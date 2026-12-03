@@ -12,7 +12,7 @@ local PlayerGui   = LocalPlayer:WaitForChild("PlayerGui", 15)
 local CFG = {
     GuiName             = "UtilityMenuGui",
     ToggleKey           = Enum.KeyCode.RightShift,
-    BlockKey            = Enum.KeyCode.F,
+    BlockKey            = Enum.KeyCode.F,x
     WalkSpeed           = 16,
     JumpPower           = 50,
     BossEngageDist      = 22,
@@ -2156,6 +2156,3 @@ task.spawn(function()
         task.wait(CFG.RefreshRate)
     end
 end)
-```[cite: 1]
-
-Bạn có cần chỉnh sửa, tối ưu hoặc thêm tính năng nào vào đoạn code này không?
