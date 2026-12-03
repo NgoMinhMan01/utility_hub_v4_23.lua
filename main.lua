@@ -2156,5 +2156,6 @@ task.spawn(function()
         task.wait(CFG.RefreshRate)
     end
 end)
+```[cite: 1]
 
 Bạn có cần chỉnh sửa, tối ưu hoặc thêm tính năng nào vào đoạn code này không?
